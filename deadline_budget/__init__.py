@@ -6,4 +6,4 @@ from .errors import DeadlineExceededError
 
 __all__ = ["BudgetContext", "DeadlineBudget", "DeadlineExceededError"]
 
-__version__ = "0.1.3"
+__version__ = "0.2.0"
